@@ -1,0 +1,112 @@
+<!DOCTYPE html> <!-- poniendo ! + tab se genera el doctype automaticamente -->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <title>Diseñador freelancer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Krub&display=swap" rel="stylesheet">
+    <link rel="preoload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet"> <!-- link nos sirve para enlazar archivos externos, en este caso una hoja de estilos -->
+</head>
+<body>
+    <header>
+        <h1 class="titulo">Abigail Bassani <span>Freelancer</span></h1>
+    </header> <!-- con header estructuramos la parte superior de la página -->
+    
+    <!-- para reconocer dónde pertenece cada cosa debemos estructurar el código, para eso tenemos distintas etiquetas -->
+<div class="nav-bg">
+<nav class="navegacion-principal contenedor"> <!-- nav nos sirve para crear un menú de navegación -->
+    <a href="#">Inicio</a> <!-- href nos sirve para enlaces, colocando # le hacemos saber al código que aun no tenemos hacia dónde ir-->
+    <a href="#">Sobre Mí </a>
+    <a href="#">Clientes</a>
+    <a href="#">Contacto</a>
+</nav>
+</div>
+
+    <section class="hero"> <!-- section es para secciones, se puede usar varias veces -->
+    <div class="contenido-hero">  
+        <h2>Diseño y Desarrollo Web <span>Freelancer</span></h2>
+     
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="#A3C9A8" class="icon icon-tabler icons-tabler-filled icon-tabler-map-pin"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M18.364 4.636a9 9 0 0 1 .203 12.519l-.203 .21l-4.243 4.242a3 3 0 0 1 -4.097 .135l-.144 -.135l-4.244 -4.243a9 9 0 0 1 12.728 -12.728zm-6.364 3.364a3 3 0 1 0 0 6a3 3 0 0 0 0 -6" />
+        <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <!-- con path definimos la forma de un icono, con stroke le damos el color, con fill el fondo, con stroke-width el grosor, con stroke-linecap la forma de las puntas y con stroke-linejoin la forma de las esquinas -->
+        <circle cx="12" cy="11" r="3"/> <!-- con circle definimos un círculo, con cx y cy le damos la posición y con r el radio -->
+            </svg>
+            Argentina, Buenos Aires</p>
+     
+        <a class="boton" href="#">Contactar</a>
+    </div>      
+    </section>
+
+<main class="contenedor sombra"> <!-- usamos main para definir el contenido principal -->
+        <h2>Mis servicios</h2>
+
+<div class="servicios"> <!-- con esta clase le damos un display flex para que los servicios se muestren en fila -->
+
+    <section class="servicio">
+    <h3>Diseño Web</h3>
+<div class="iconos"> <!-- con esta clase le damos un tamaño fijo a los iconos y un color de fondo -->
+    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#A3C9A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-palette"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" /><path d="M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg>
+</div>    
+    <p>Maquetación de sitios web utilizando HTML y CSS, aplicando buenas prácticas de estructura, semántica y estilos responsivos.</p>
+    </section>
+    <section class="servicio">
+    <h3>Aplicación Móvil</h3>
+    <div class="iconos">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#A3C9A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-android"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 10l0 6" /><path d="M20 10l0 6" /><path d="M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1 10 0" /><path d="M8 3l1 2" /><path d="M16 3l-1 2" /><path d="M9 18l0 3" /><path d="M15 18l0 3" /></svg>
+    </div>
+    <p>Adaptación de interfaces a distintos dispositivos mediante diseño responsivo con CSS Grid y Flexbox.</p>    
+    </section>
+    <section class="servicio">
+    <h3>E-Commerce</h3>
+    <div class="iconos">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="#A3C9A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-credit-card-pay"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 19h-6a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5" /><path d="M3 10h18" /><path d="M16 19h6" /><path d="M19 16l3 3l-3 3" /><path d="M7.005 15h.005" /><path d="M11 15h2" /></svg>
+    </div>
+    <p>Creación de layouts para páginas comerciales simuladas, organizando contenido e imágenes con enfoque en experiencia visual.</p>    
+    </section>
+</div> <!-- cerramos el div de servicios -->
+
+    <section>
+    <h2>Contacto</h2>
+
+    <form class="formulario"> <!-- acá empezamos a crear nuestro formulario -->
+        <fieldset> 
+            <legend>Contactanos llenando todos los campos</legend>
+
+            <div class="contenedor-campos">    
+            <div class="campo"> <!-- div es para cuando no usamos ninguno de los anteriores -->
+            <label for="nombre">Nombre</label> <!-- con label definimos el nombre de lo q debemos llenar y con el input generamos dónde vamos a completar -->
+            <input class="input-text" id="nombre" type="text" placeholder="Nombre">
+            </div>
+            
+            <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input class="input-text" id="telefono" type="tel" placeholder="Teléfono">
+            </div>
+
+            <div class="campo">
+                <label for="correo">Correo</label>
+                <input class="input-text" id="correo" type="email" placeholder="Correo">
+            </div>
+            
+            <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea class="input-text" id="mensaje" placeholder="Escribe tu mensaje aquí"></textarea>
+            </div>
+            </div> <!-- cerramos el div de contenedor campos -->
+
+            <div class="alinear-derecha flex"> <!-- con esta clase alineamos el botón a la derecha -->
+                <input class="boton w-100" type="submit" value="Enviar">
+            </div>
+
+        </fieldset>
+    </form>
+    </section>    
+</main>
+    <footer class="footer"> <!-- con footer estructuramos la parte inferior de la página -->
+    <p>Todos los derechos reservados, Abigail Bassani</p>
+    </footer>
+
+</body>
+</html>
